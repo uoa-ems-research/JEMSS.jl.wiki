@@ -1,4 +1,4 @@
-The simulation can either use a calls csv file using `<calls>calls.csv</calls>` under `simConfig/simFiles` in a sim config, or the calls can be generated based on parameters in a call generation config file using `<callGenConfig>gen_config.xml</callGenConfig>`.
+The simulation can either use a calls csv file using `<calls>calls.csv</calls>` under `simConfig/simFiles` in a sim config (e.g. [sim_config.xml](https://github.com/uoa-ems-research/JEMSS.jl/blob/master/example/input/sim_config.xml)), or the calls can be generated based on parameters in a call generation config file using `<callGenConfig>gen_config.xml</callGenConfig>`.
 For an example of such a file, see [JEMSS/data/cities/auckland/models/1/calls/reps/train/gen_config.xml](https://github.com/uoa-ems-research/JEMSS.jl/blob/master/data/cities/auckland/models/1/calls/reps/train/gen_config.xml).
 
 Below explains the contents of the call generation config file:
