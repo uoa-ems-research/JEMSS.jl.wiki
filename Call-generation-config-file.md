@@ -51,4 +51,4 @@ Below explains the contents of the call generation config file:
 
 The statistical distributions used above like `Exponential` and `Normal` are provided by [Distributions.jl](https://juliastats.org/Distributions.jl/stable/), through which many other distributions are available.
 
-The seed values (`seed`, `cellSeed`, `cellLocSeed`) are for seeding the random number generators so that the simulation events are reproducible. They are optional but it is recommended to specify seed values (rather than omitting them) but make sure that different seeds are used for training, validation, and testing data.
+The seed attributes (`seed`, `cellSeed`, `cellLocSeed`) are for seeding the random number generators so that the generated calls are reproducible. These seed attributes are optional but it is recommended to specify seed values (rather than omitting them), but make sure that different seeds are used for training, validation, and testing data.
