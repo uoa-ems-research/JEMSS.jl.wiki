@@ -17,4 +17,4 @@ osmfilter.exe %input% %options% -o=%output%
 Next we need to calculate road arc travel times and write to csv.
 This is done via script [such as this](https://github.com/uoa-ems-research/JEMSS.jl/blob/master/data/cities/auckland/models/1/travel/roads/run.jl).
 The section between `## parameters` and `## processing` in the script has parameters that you will need to set.
-I have not tested using this script since Julia v1.0 so it is likely that some things will be broken.
+I have not tested using this script since Julia v1.0 so it is possible that there will be runtime errors.
